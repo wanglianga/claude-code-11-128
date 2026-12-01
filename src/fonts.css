@@ -1,0 +1,3 @@
+/* Bundle the CJK webfont so the UI is readable in any environment, not
+   only where system Chinese fonts exist. latin subset keeps it light. */
+@import '@fontsource-variable/noto-sans-sc/wght.css';

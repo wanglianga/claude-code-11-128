@@ -1,0 +1,11 @@
+services:
+  marble-lab:
+    build:
+      context: .
+      args:
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmmirror.com}
+    image: marble-lab:latest
+    container_name: marble-lab
+    ports:
+      - "4173:4173"
+    restart: unless-stopped
